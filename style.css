@@ -84,7 +84,7 @@ header a:hover{
 /*an id thus start with hashtag*/
 #showcase{
 	min-height:400px;
-	background:url('../images/cat.jpeg') no-repeat;
+	background:url('cat.jpeg') no-repeat;
 	background-position: center;
 	background-size: cover;
 	justify-content: center;
