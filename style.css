@@ -5,7 +5,10 @@ body{
 	background-color: lightgrey;
 }
 
-.container{
+.container: :after{
+	content: "";
+	display:table;
+	clear:both:
 	width:80%;
 	margin:auto;
 }
@@ -33,7 +36,7 @@ header{
 	color:beige;
 	padding-top:30px;
 	min-height: 70px;
-	border-bottom:black; 3px solid;
+	border-bottom:3px solid black;
 }
 
 /*for links(blue)[menu]*/
